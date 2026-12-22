@@ -1,0 +1,9 @@
+.vs/
+bin/
+obj/
+node_modules/
+*.user
+*.pdb
+*.zip
+*.pubxml.user
+.env

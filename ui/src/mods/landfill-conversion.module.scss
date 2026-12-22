@@ -1,0 +1,97 @@
+.gallery { display: block; margin: 6px 0 12px; }
+.galleryRow { display: flex; flex-direction: row; align-items: flex-start; margin-bottom: 8px; }
+.gallerySlot { flex: 0 0 25%; width: 25%; min-width: 0; box-sizing: border-box; padding: 0 3px; }
+.templateCard, .options button { min-width: 0; text-align: left; cursor: pointer; color: #f6eae3; border: 1px solid #71534a; border-radius: 5px; }
+.templateCard:focus-visible, .options button:focus-visible { outline: 2px solid #ffba91; outline-offset: 2px; }
+.options button[aria-pressed="true"] { border-color: #e6ab76; background: #584036; }
+.templateCard img, .placeholderArt { display: block; width: 62px; height: 62px; max-width: 100%; margin: 0 auto; object-fit: cover; border: 1px solid #71534a; border-radius: 5px; box-sizing: border-box; }
+.templateCard[aria-current="step"] img, .templateCard:not(:disabled):hover img { border-color: #f3b08a; }
+.templateTitle { display: block; min-height: 18px; padding-top: 5px; font-size: 11px; font-weight: 600; text-align: center; white-space: normal; word-wrap: break-word; }
+.templateCard:disabled { cursor: default; opacity: .55; }
+.templateCard.previewBlocked img { opacity: .45; }
+.templateCard.previewBlocked .templateTitle { color: #c3b9b5; }
+.previewAssessment { display: block; border-left: 3px solid #c18c68; padding-left: 8px; margin: 8px 0; }
+.previewAssessment strong, .previewAssessment p { display: block; }
+.previewAssessment p { white-space: normal; margin: 4px 0 0; }
+.placeholderArt { border-color: #605b5b; background: #3d3939; }
+.customized { color: #ffd1a6; border-radius: 50%; padding: 1px 4px; background: #694638; }
+.previewArt { display: block; width: 100%; height: 174px; object-fit: cover; border-radius: 4px; }
+.preview h3 { margin: 10px 0 5px; }
+.preview p { line-height: 1.45; }
+.planDetails { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 7px 10px; font-size: 12px; margin: 12px 0; }
+.planDetails dt { color: #dbc2b4; }
+.planDetails dd { margin: 0; text-align: right; color: #ffd2ab; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin: 10px 0; }
+.actions > button { padding: 7px 8px; font-size: 12px; }
+.actions .buildAction { background: #8a5039; border-color: #c18c68; }
+.estimates { margin: 8px 0; }
+.materialGroup + .materialGroup { margin-top: 10px; padding-top: 8px; border-top: 1px solid #5d4740; }
+.subtitle { display: block; margin-top: 3px; font-size: 11px; font-weight: normal; line-height: 1.4; opacity: .88; }
+.confirmation { border: 1px solid #975e46; border-radius: 4px; margin: 10px 0; padding: 6px 10px; background: #3d2d28; }
+.editor { pointer-events: auto; position: absolute; z-index: 2; width: 660px; max-width: calc(100vw - 24px); overflow: hidden; color: #f4ebe6; background: #211e1f; border: 1px solid #b68366; border-radius: 7px; box-shadow: 0 13px 34px #000b; }
+.editorHeader { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 11px 15px; font-size: 15px; background: #784d3b; cursor: move; user-select: none; }
+.editorTabs { display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 14px; background: #2b2526; border-bottom: 1px solid #5e4940; }
+.editorTabs button { flex: 1; }
+.editorTabs .activeTab { background: #995b44; border-color: #efae85; }
+.editorBody { display: grid; grid-template-columns: 1fr 1.1fr; gap: 16px; padding: 13px 14px; box-sizing: border-box; max-height: 54vh; overflow-y: auto; }
+.options { display: flex; flex-direction: column; gap: 8px; }
+.options button { padding: 10px; }
+.options button span { display: block; margin-top: 4px; font-size: 12px; line-height: 1.4; color: #dfc7ba; }
+.reference { min-width: 0; margin: 0; }
+.reference figcaption { margin-top: 5px; font-size: 11px; color: #d4b8a7; }
+.editorFooter { display: flex; justify-content: flex-end; gap: 8px; padding: 10px 14px; border-top: 1px solid #5e4940; background: #2b2526; }
+.diagram {
+    position: relative; width: 100%; height: 174px; min-height: 174px; box-sizing: border-box; overflow: hidden; border: 1px solid #66736a; border-radius: 4px;
+    background: #253b38;
+    background-image: linear-gradient(0deg, #a7c5a512 1px, transparent 1px), linear-gradient(90deg, #a7c5a512 1px, transparent 1px);
+    background-size: 16px 16px;
+    isolation: isolate;
+}
+.diagramPlot {
+    position: absolute; left: 8%; top: 12%; width: 84%; height: 70%; box-sizing: border-box;
+    border: 2px solid #c7c694; border-radius: 30% 27% 25% 29%; background: #526d4d;
+    box-shadow: 0 0 0 4px #899c6b33;
+}
+.diagram[data-ground="1"] .diagramPlot { background: #70855d; }
+.diagram[data-ground="2"] .diagramPlot { background: #536d49; }
+.diagram[data-template="solar"][data-ground="2"] .diagramPlot { background: #8d8e78; }
+.diagramNorth, .diagramCaption { position: absolute; z-index: 2; color: #e5efd9; font-size: 10px; }
+.diagramNorth { top: 6px; right: 8px; font-weight: bold; }
+.diagramCaption { bottom: 6px; left: 8px; }
+.meadowPath, .meadowPathRight {
+    position: absolute; top: 13%; right: 13%; bottom: 14%; left: 13%; border: 4px solid #dec99b; border-radius: 44% 37% 42% 45%;
+}
+.diagram[data-layout="1"] .meadowPath { right: 47%; }
+.meadowPathRight { left: 46%; }
+.diagram[data-layout="2"] .meadowPath { top: 8%; right: 6%; bottom: 8%; left: 6%; border-left-color: transparent; border-right-color: transparent; }
+.meadowAccess { position: absolute; left: 49%; top: 85%; width: 4px; height: 16%; background: #dec99b; }
+.planTree, .planPlanting, .planDeck, .planBench { position: absolute; display: block; z-index: 1; }
+.planTree { width: 6%; height: 13%; border-radius: 50%; background: #213f39; border: 1px solid #8ea374; }
+.planPlanting { width: 10%; height: 9%; border-radius: 50%; background: #b99b57; opacity: .78; }
+.diagram[data-ground="1"] .planPlanting { height: 6%; background: #a5bd77; }
+.diagram[data-ground="2"] .planPlanting { width: 6%; background: #8ab07d; opacity: .4; }
+.planDeck { width: 10%; height: 13%; top: 11%; left: 45%; background: #a06b49; border: 2px solid #eed6ab; border-radius: 4px; }
+.planDeck + .planDeck { top: 76%; left: 66%; }
+.planBench { width: 5%; height: 6%; top: 74%; border-radius: 2px; background: #f0d39d; }
+.solarAccess { position: absolute; top: 9%; right: 7%; bottom: 9%; left: 7%; border: 3px solid #cdc49b; border-radius: 28%; }
+.solarArray { position: absolute; top: 19%; right: 18%; bottom: 24%; left: 18%; display: flex; flex-direction: column; justify-content: space-between; }
+.solarRow { flex: 1; display: flex; gap: 11%; align-items: center; }
+.solarRow i { flex: 1; height: 61%; border: 1px solid #8ac3c7; border-radius: 2px; background: #203e51; }
+.diagram[data-layout="1"] .solarRow { gap: 22%; }
+.diagram[data-layout="2"] .solarRow { gap: 10%; }
+.diagram[data-layout="2"] .solarRow i:first-child { flex: 1.5; }
+.solarYard { position: absolute; width: 15%; height: 12%; left: 49%; bottom: 7%; border: 2px solid #edcf9c; background: #896541; }
+.solarFence { position: absolute; top: 4%; right: 4%; bottom: 4%; left: 4%; border: 2px dashed #e0d9ad; border-radius: 27%; }
+@media (max-width: 540px) {
+    .editorBody { grid-template-columns: 1fr; }
+}
+
+
+.planPerimeter { position: absolute; top: 4%; left: 4%; right: 4%; bottom: 4%;
+    border: 3px dashed #a5bb75; border-radius: 31%; pointer-events: none; }
+.diagram[data-perimeter="2"] .planPerimeter { border: 8px solid #456844; opacity: 0.83; }
+.planExtraAccess { position: absolute; left: 48%; top: 78%; width: 7%; height: 23%; background: #cfb78a; }
+.diagram[data-access="2"] .planExtraAccess { top: 3%; left: 30%; width: 40%; height: 94%;
+    background: transparent; border: 3px solid #cfb78a; border-radius: 37%; }
+.diagram[data-template="solar"][data-access="1"] .solarArray { left: 24%; right: 21%; }
+.diagram[data-template="solar"][data-access="2"] .solarArray { left: 32%; right: 32%; }

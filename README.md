@@ -1,9 +1,5 @@
 # Landfill Lifecycle
-## V0.6 Beta Early Access · project preview
-
-**Release status** — This page describes the Windows release candidate for Cities: Skylines II. Downloads and source are pending distribution review. There is no public installation link yet.
-
-In the current build, the Nature Reserve reloaded with all 17 saved path connections in place. Removing one park while keeping another intact and recovering from interrupted construction still need in-game verification. Please keep a separate save before trying the beta when it becomes available.
+## V0.6 Beta Early Access
 
 Twenty years ago, you built a landfill on the edge of town. Now the city has grown around it. When it fills up, what happens to that land?
 
@@ -54,3 +50,5 @@ The network override in Maintenance under Utilities is experimental. It targets 
 Please include your game and mod versions, template, site shape, active mods, optional assets, whether you reloaded, and steps to reproduce the issue. Include the panel message and a screenshot if possible. Remove personal paths from log excerpts.
 
 Development and testing used AI assistance. The park system adapts work by jackwrichards from Placemaker. No separate Placemaker installation is required. My priorities are save compatibility, recovery and long-term maintenance. More conversion options and a replacement main building are possibilities for later updates.
+
+See [Build instructions](BUILD.md) and [Third-party notices](THIRD_PARTY_NOTICES.md).

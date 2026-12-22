@@ -1,0 +1,104 @@
+.arrow,.lit {align-self:center;width:0;height:0;margin:6px 0 4px;border-left:10px solid transparent;border-right:10px solid transparent;border-top:10px solid #746860;font-size:0;}
+.lit {border-top-color:#83d990;}
+.shelf .buildRow {display:flex;flex-direction:row;width:100%;button{flex:1;white-space:normal;}}
+.shelf button.construct {background-color:#286c43;color:#fff;}
+.shelf button.abort {background-color:#963831;color:#fff;}
+.clock {background-color:#262421;color:#ebddcd;border:1px solid #977760;border-radius:6px;padding:12px;margin:6px 0;display:flex;flex-direction:column;
+ strong {font-size:17px;color:#ffd49d;margin-bottom:4px;}
+ button {padding:8px;background-color:#893d34;color:white;margin-top:8px;}
+}
+.meter {height:7px;margin:8px 0;background-color:#534b46;border-radius:3px;overflow:hidden;
+ div {height:100%;background-color:#83c893;}
+}
+.overlay .clock {width:385px;}
+.overlay {
+    position:absolute; left:0; top:0; width:100vw; height:100vh; z-index:10000; pointer-events:auto;
+    display:flex; align-items:center; justify-content:center; background-color:rgba(6,14,22,.62);
+}
+.dialog,.shelf {
+    color:#f4ebe6; font-size:15px; display:flex; flex-direction:column; background-color:#211e1f;
+    button {color:#f6eae3; background-color:#4d3934; border-radius:5px; margin:3px; padding:8px 12px; font-size:15px;
+        &:hover {background-color:#795144;}
+        &:disabled {background-color:#273841; color:#8498a4;}
+    }
+    button.primary,button.chosen {background-color:#995b44; color:white;
+        &:hover{background-color:#b87554;}
+        &:disabled{background-color:#2e424a;color:#82959c;}
+    }
+    button.cancel {background-color:#a53c42; &:hover{background-color:#ca5057;}}
+    p,.note,.sub {color:#dfcfc7; margin:7px 3px; font-size:15px; white-space:normal;}
+}
+.shelf {padding:10px; border-radius:7px;}
+.dialog {width:1440px; max-width:96vw; height:94vh; padding:18px; border-radius:12px;}
+.title {font-size:21px; font-weight:bold; color:white;}
+.row,.nav,.list,.amount,.top,.footer,.legend,.body {display:flex; flex-direction:row; align-items:center;}
+.row,.list,.nav,.legend {flex-wrap:wrap;}
+.top,.footer,.amount {justify-content:space-between;}
+.footer,.top,.nav {flex-shrink:0;}
+.footer .note,.amount span {flex:1;}
+.nav {padding:6px 0;}
+.body {align-items:stretch; flex:1; min-height:0; margin:8px 0;}
+.panel,.map {display:flex;flex-direction:column; padding:15px; background-color:#2b2526; border-radius:7px;}
+.panel {width:33%; overflow-y:auto; margin-right:12px;}
+.panel > *,.map > * {flex-shrink:0;}
+.map {flex:1; overflow-y:auto;}
+.chart {display:flex; flex-direction:column;}
+.group,.amount {margin:6px 0;}
+.label,.ledger b {color:#ffd1a6; font-size:16px;}
+.amount b,.legend b,.legend span {margin:5px 10px;}
+.notice {color:#ffd693;}
+.ledger {padding-top:7px;}
+.planTitle {margin:10px 6px 2px; color:#ffe1b2; font-size:17px;}
+.planDetails {
+    margin:6px 0;
+    > div {display:flex; flex-direction:row; justify-content:space-between; padding:4px; border-bottom:1px solid #5e4940;}
+    dt {color:#dfcfc7;}
+    dd {margin-left:8px; text-align:right;}
+}
+
+.dialog {border:1px solid #b68366; border-radius:7px; padding:12px;}
+.top {background-color:#784d3b; padding:8px 12px;}
+.nav {background-color:#2b2526; border-bottom:1px solid #5e4940;}
+.shelf svg {display:block; margin:0 auto;}
+.shelf button[aria-current="step"] svg {border:1px solid #f3b08a;}
+.shelf button {white-space:normal;}
+
+.shelf button.tile {padding:0; margin:0; border:0; background-color:transparent; display:flex; flex-direction:column; align-items:center; width:100%;}
+.dialog button.routed {background-color:#23634c; color:#fff;} .dialog button.gapOnly {background-color:#815016; color:#fff;} .dialog button.routed:hover,.dialog button.gapOnly:hover {border-color:#fff;}
+.items { margin:4px 0; }
+.items ul { align-items:center; padding:2px 0; }
+.items li { display:flex; align-items:center; }
+.dialog .items button { width:auto; margin:2px 0 2px 2px; padding:5px 8px; font-size:13px; background-color:#344955; }
+.dialog .items button[aria-checked="false"] {background-color:#332f30;color:#c4b9b3;}
+.dialog .items button:hover {background-color:#795144;}
+
+.shelf button.tile {height:132px; justify-content:flex-start; border-radius:5px; background-color:#362f2e;}
+.shelf button.tile[aria-current="step"] {background-color:#654539;}
+.shelf button.tile:disabled {opacity:.68; background-color:#302e2e; color:#ccc;}
+.tile:disabled img {opacity:.72;}
+.tile .caption,.tile .status {display:flex; width:100%; justify-content:center; align-items:center; text-align:center; white-space:normal; font-size:12px; line-height:14px;}
+.tile .caption {height:44px; font-weight:bold;}
+.tile .status {height:26px; font-size:11px; line-height:12px; color:#e8c59d;}
+.tile:disabled .status {color:#ddd;}
+.mini {display:block; width:62px; height:62px; overflow:hidden; border-radius:5px;}
+
+.help {position:fixed;z-index:10050;pointer-events:none;width:360px;white-space:normal;background-color:#121d23;color:#fff6e5;border:1px solid #ad8970;border-radius:6px;padding:11px;font-size:15px;line-height:20px;}
+.dialog button:disabled {opacity:.52;}
+.dialog .items ul {display:flex;flex-direction:row;flex-wrap:wrap;}
+.dialog .items li::before {display:none;}
+.swatch,.key span,.dot {display:inline-block;width:13px;height:13px;margin-right:7px;border-radius:2px;border:1px solid #aaa;}
+.key {padding:7px;background-color:#211f21;border-radius:5px;}
+.key > div {margin:3px;}
+.bubble {padding:10px;border-radius:8px;background-color:#1d282c;border:1px solid #476169;}
+.dialog button.choice {display:flex;align-items:center;text-align:left;white-space:normal;width:97%;background-color:#33454c;}
+.dialog button.choice:hover {background-color:#426267;}
+.dialog button.choice[aria-checked="true"] {background-color:#25584b;}
+.choice small {display:block;color:#dde3e4;margin-top:2px;font-size:14px;}
+.choice .dot {flex-shrink:0;border-radius:9px;border:2px solid #d7e0de;}
+.viewport {position:relative;flex:1;min-height:0;overflow:hidden;}
+.viewport svg {position:absolute;left:0;top:0;}
+.zoomControls {position:absolute;left:9px;bottom:8px;display:flex;flex-direction:row;align-items:center;background-color:#253139;border-radius:5px;padding:3px 8px;color:#eee;}
+.zoomControls span {margin:0 6px;}
+.dialog button.choice {height:auto; flex-shrink:0;}
+.choiceText {display:flex;flex-direction:column;flex:1 1 0;min-width:0;white-space:normal;}
+.choiceHelp {color:#dde3e4;margin-top:3px;font-size:14px;white-space:normal;}
